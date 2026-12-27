@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Ciudad Blanca Wine Light",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Unofficial light theme in the wine red of the Universidad Nacional de Colombia. Not affiliated with the university.",
   "icons": {
     "128": "images/icon128.png"

@@ -58,7 +58,9 @@ def store_icon(design, mode):
 def promo(design, mode):
     img = Image.new("RGBA", (440, 280), mode["bg"] + (255,))
     art = design.art(mode)
-    img.alpha_composite(art.crop((design.PROMO_X, 0, design.PROMO_X + 440, art.height)), (0, 280 - art.height))
+    height = min(art.height, 280)
+    img.alpha_composite(art.crop((design.PROMO_X, art.height - height, design.PROMO_X + 440, art.height)),
+                        (0, 280 - height))
     return img.convert("RGB")
 
 

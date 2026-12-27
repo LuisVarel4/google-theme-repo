@@ -4,10 +4,10 @@ import math
 from PIL import Image, ImageDraw
 
 NAME = "Ciudad Blanca {}"
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 DESCRIPTION = ("Unofficial {} theme in the colours of the Universidad Nacional de Colombia. "
                "Not affiliated with the university.")
-PROMO_X = 1130  # left edge of the part of the artwork shown on the promo tile
+PROMO_X = 740  # left edge of the part of the artwork shown on the promo tile
 
 # Palette from the UNAL visual identity guide
 GREEN = (148, 180, 59)       # Pantone 376 C, institutional
@@ -85,7 +85,8 @@ MODES = {
     },
 }
 
-SIZE = (1920, 210)
+SIZE = (1920, 380)
+LETTER_STRENGTH = 0.05  # how far the U and N lean from the page colour towards white
 
 
 def art(mode):
@@ -122,6 +123,22 @@ def art(mode):
                 color = c["lit"] if (f * 5 + b * 3 + x) % 4 == 0 else c["window"]
                 rect(round(x + 9 + b * bay), round(top + 9 + f * gap), round(bay - 4), round(gap - 7), color)
 
+    def letters(bottom, height, width, stem):
+        """Faint U and N rising behind the hills, one on each side of the shortcuts."""
+        tone = tuple(round(v + (255 - v) * LETTER_STRENGTH) for v in mode["bg"])
+        top = bottom - height
+        x = 560 - width // 2
+        d.rounded_rectangle((x * s, (top - width) * s, (x + width) * s, bottom * s), width / 2 * s, fill=tone)
+        d.rounded_rectangle(((x + stem) * s, (top - width) * s, (x + width - stem) * s, (bottom - stem) * s),
+                            (width / 2 - stem) * s, fill=mode["bg"])
+        rect(x, top - width, width + 1, width, mode["bg"])
+        x = 1360 - width // 2
+        rect(x, top, stem, height, tone)
+        rect(x + width - stem, top, stem, height, tone)
+        d.polygon([(px * s, py * s) for px, py in (
+            (x, top), (x + stem, top), (x + width, bottom), (x + width - stem, bottom))], fill=tone)
+
+    letters(h - 60, 250, 190, 50)
     hills(112, ((34, 2, 0.4), (16, 5, 1.7), (7, 9, 0.2)), c["far"])
     hills(58, ((16, 3, 2.1), (8, 7, 0.9)), c["near"])
     for x, bw, bh, floors, bays, roof in (

@@ -4,7 +4,7 @@ from designs.campus import BLACK, DARK_RED, GREY, LIGHT_GREY, PROMO_X, RED, WHIT
 __all__ = ["NAME", "VERSION", "DESCRIPTION", "PROMO_X", "MODES", "art", "icon"]
 
 NAME = "Ciudad Blanca Wine {}"
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 DESCRIPTION = ("Unofficial {} theme in the wine red of the Universidad Nacional de Colombia. "
                "Not affiliated with the university.")
 
