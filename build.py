@@ -103,7 +103,7 @@ def main():
     for file in sorted((ROOT / "designs").glob("*.py")):
         design = importlib.import_module(f"designs.{file.stem}")
         for mode_name, mode in design.MODES.items():
-            build(design, file.stem, mode_name, mode)
+            build(design, file.stem.replace("_", "-"), mode_name, mode)
 
 
 if __name__ == "__main__":

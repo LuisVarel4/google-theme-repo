@@ -22,7 +22,7 @@ WHITE = (255, 255, 255)
 MODES = {
     "light": {
         "panel": GREEN, "bg": DARK_GREEN,
-        "scene": {"far": (84, 124, 72), "near": (104, 143, 66), "wall": WHITE, "shade": (221, 226, 212),
+        "scene": {"hill": DARK_GREEN, "far": (84, 124, 72), "near": (104, 143, 66), "wall": WHITE, "shade": (221, 226, 212),
                   "window": GREY, "lit": GREY, "tree": GREEN, "tree2": (58, 90, 52), "accent": RED},
         "colors": {
             "frame": GREEN,
@@ -53,7 +53,7 @@ MODES = {
     },
     "dark": {
         "panel": DARK_GREEN, "bg": BLACK,
-        "scene": {"far": (37, 46, 35), "near": (48, 68, 44), "wall": LIGHT_GREY, "shade": (134, 137, 134),
+        "scene": {"hill": GREEN, "far": (37, 46, 35), "near": (48, 68, 44), "wall": LIGHT_GREY, "shade": (134, 137, 134),
                   "window": (52, 55, 55), "lit": (205, 224, 140), "tree": DARK_GREEN, "tree2": (50, 78, 46),
                   "accent": RED},
         "colors": {
@@ -144,10 +144,9 @@ def icon(mode, size):
     def box(x, y, w, h):
         return (round(x * k), round(y * k), round((x + w) * k) - 1, round((y + h) * k) - 1)
 
-    hill = DARK_GREEN if mode["panel"] == GREEN else GREEN
-    d.ellipse(box(-22, 42, 140, 120), fill=hill)
+    d.ellipse(box(-22, 42, 140, 120), fill=c["hill"])
     d.rectangle(box(22, 30, 40, 48), fill=WHITE)
-    d.rectangle(box(18, 25, 48, 5), fill=RED)
+    d.rectangle(box(18, 25, 48, 5), fill=c["accent"])
     for y in (37, 50, 63):
         for x in (28, 39, 50):
             d.rectangle(box(x, y, 7, 8), fill=GREY)

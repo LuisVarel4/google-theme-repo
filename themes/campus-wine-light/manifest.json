@@ -1,0 +1,141 @@
+{
+  "manifest_version": 3,
+  "name": "Ciudad Blanca Wine Light",
+  "version": "1.0.0",
+  "description": "Unofficial light theme in the wine red of the Universidad Nacional de Colombia. Not affiliated with the university.",
+  "icons": {
+    "128": "images/icon128.png"
+  },
+  "theme": {
+    "images": {
+      "theme_ntp_background": "images/ntp.png"
+    },
+    "colors": {
+      "frame": [
+        118,
+        35,
+        47
+      ],
+      "frame_inactive": [
+        232,
+        200,
+        204
+      ],
+      "frame_incognito": [
+        86,
+        90,
+        92
+      ],
+      "frame_incognito_inactive": [
+        110,
+        114,
+        116
+      ],
+      "background_tab": [
+        118,
+        35,
+        47
+      ],
+      "background_tab_inactive": [
+        232,
+        200,
+        204
+      ],
+      "background_tab_incognito": [
+        86,
+        90,
+        92
+      ],
+      "background_tab_incognito_inactive": [
+        110,
+        114,
+        116
+      ],
+      "tab_background_text": [
+        255,
+        255,
+        255
+      ],
+      "tab_background_text_inactive": [
+        29,
+        29,
+        27
+      ],
+      "tab_background_text_incognito": [
+        255,
+        255,
+        255
+      ],
+      "tab_background_text_incognito_inactive": [
+        255,
+        255,
+        255
+      ],
+      "tab_text": [
+        29,
+        29,
+        27
+      ],
+      "toolbar": [
+        255,
+        255,
+        255
+      ],
+      "toolbar_text": [
+        29,
+        29,
+        27
+      ],
+      "toolbar_button_icon": [
+        118,
+        35,
+        47
+      ],
+      "bookmark_text": [
+        29,
+        29,
+        27
+      ],
+      "omnibox_background": [
+        247,
+        237,
+        238
+      ],
+      "omnibox_text": [
+        29,
+        29,
+        27
+      ],
+      "button_background": [
+        118,
+        35,
+        47
+      ],
+      "ntp_header": [
+        118,
+        35,
+        47
+      ],
+      "ntp_background": [
+        118,
+        35,
+        47
+      ],
+      "ntp_text": [
+        255,
+        255,
+        255
+      ],
+      "ntp_link": [
+        255,
+        255,
+        255
+      ]
+    },
+    "properties": {
+      "ntp_background_alignment": "bottom",
+      "ntp_background_repeat": "repeat-x",
+      "ntp_logo_alternate": 1
+    }
+  }
+}

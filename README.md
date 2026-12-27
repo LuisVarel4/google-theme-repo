@@ -20,6 +20,14 @@ artwork; not affiliated with or endorsed by the university.
 | --- | --- |
 | ![Ciudad Blanca Light](store/campus-light-screenshot-1280x800.png) | ![Ciudad Blanca Dark](store/campus-dark-screenshot-1280x800.png) |
 
+### Ciudad Blanca Wine
+
+The same campus in the university's wine red.
+
+| Light | Dark |
+| --- | --- |
+| ![Ciudad Blanca Wine Light](store/campus-wine-light-screenshot-1280x800.png) | ![Ciudad Blanca Wine Dark](store/campus-wine-dark-screenshot-1280x800.png) |
+
 ## Layout
 
 - `designs/`: one Python file per theme, with its name, version, colours and artwork
