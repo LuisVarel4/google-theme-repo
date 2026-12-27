@@ -1,0 +1,141 @@
+{
+  "manifest_version": 3,
+  "name": "Lane 4 Light",
+  "version": "1.0.0",
+  "description": "A light theme for swimmers: pool blues, freestyle swimmers and a lane rope along every new tab.",
+  "icons": {
+    "128": "images/icon128.png"
+  },
+  "theme": {
+    "images": {
+      "theme_ntp_background": "images/ntp.png"
+    },
+    "colors": {
+      "frame": [
+        112,
+        205,
+        221
+      ],
+      "frame_inactive": [
+        178,
+        228,
+        237
+      ],
+      "frame_incognito": [
+        14,
+        67,
+        104
+      ],
+      "frame_incognito_inactive": [
+        40,
+        88,
+        122
+      ],
+      "background_tab": [
+        112,
+        205,
+        221
+      ],
+      "background_tab_inactive": [
+        178,
+        228,
+        237
+      ],
+      "background_tab_incognito": [
+        14,
+        67,
+        104
+      ],
+      "background_tab_incognito_inactive": [
+        40,
+        88,
+        122
+      ],
+      "tab_background_text": [
+        10,
+        32,
+        48
+      ],
+      "tab_background_text_inactive": [
+        10,
+        32,
+        48
+      ],
+      "tab_background_text_incognito": [
+        255,
+        255,
+        255
+      ],
+      "tab_background_text_incognito_inactive": [
+        255,
+        255,
+        255
+      ],
+      "tab_text": [
+        10,
+        32,
+        48
+      ],
+      "toolbar": [
+        255,
+        255,
+        255
+      ],
+      "toolbar_text": [
+        10,
+        32,
+        48
+      ],
+      "toolbar_button_icon": [
+        0,
+        97,
+        150
+      ],
+      "bookmark_text": [
+        10,
+        32,
+        48
+      ],
+      "omnibox_background": [
+        230,
+        245,
+        249
+      ],
+      "omnibox_text": [
+        10,
+        32,
+        48
+      ],
+      "button_background": [
+        112,
+        205,
+        221
+      ],
+      "ntp_header": [
+        112,
+        205,
+        221
+      ],
+      "ntp_background": [
+        0,
+        97,
+        150
+      ],
+      "ntp_text": [
+        255,
+        255,
+        255
+      ],
+      "ntp_link": [
+        255,
+        255,
+        255
+      ]
+    },
+    "properties": {
+      "ntp_background_alignment": "bottom",
+      "ntp_background_repeat": "repeat-x",
+      "ntp_logo_alternate": 1
+    }
+  }
+}
